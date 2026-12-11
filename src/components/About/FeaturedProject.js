@@ -61,7 +61,7 @@ function FeaturedProject() {
         <p className="fp-role">Architect · Frontend Developer · iOS & Android</p>
         <p className="fp-tagline">
           Eco-friendly community carpooling — share rides, cut costs, reduce emissions.{" "}
-          <span className="fp-sub">Think BlaBlaCar, built from scratch with a 100% serverless backend.</span>
+          <span className="fp-sub">Built from scratch with a 100% serverless backend.</span>
         </p>
       </div>
 

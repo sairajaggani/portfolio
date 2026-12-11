@@ -22,15 +22,7 @@ function About() {
             <h1 style={{ fontSize: "2.1em", paddingBottom: "20px" }}>
               Featured <strong className="purple">Project</strong>
             </h1>
-            <div className="about-bio-strip">
-              <span className="about-bio-degree">M.S. Computer Science</span>
-              <span className="about-bio-dot">·</span>
-              <span>Full Stack &amp; Mobile Developer</span>
-            </div>
-            <p className="about-bio-interests">
-              Outside of coding —{" "}
-              <span className="purple">learning new tech</span>, playing games, music &amp; travelling.
-            </p>
+          
             <FeaturedProject />
           </Col>
           <Col

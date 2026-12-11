@@ -11,7 +11,10 @@ function Type() {
         autoStart: true,
         loop: true,
         deleteSpeed: 60,
+        pauseFor: 2000,
+
       }}
+      
     />
   );
 }

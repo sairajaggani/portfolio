@@ -33,7 +33,7 @@ function Projects() {
               isBlog={false}
               title="Automated Job Application System"
               ghLink="https://github.com/sairajaggani/AutomateJobMail"
-              description="Parses job description PDFs, uses an LLM to generate a tailored cover letter and recruiter email, auto-selects the most relevant resume, and sends via Gmail API — reducing per-application time from ~15 min to under 60 seconds. Supports batch mode with a web UI pipeline manager."
+              description="Built an AI-powered job application platform that analyzes job descriptions, selects relevant resume versions, and generates tailored cover letters and recruiter emails using LLMs. Integrated Gmail API for application outreach and developed a web-based pipeline manager with batch processing, reducing application preparation time from 15 minutes to under 60 seconds."
             />
           </Col>
 
@@ -42,7 +42,7 @@ function Projects() {
               imgPath={aichef}
               isBlog={false}
               title="AI Fridge Chef"
-              description="Web app that accepts ingredient input and calls Google Gemini API to generate personalized recipes with step-by-step instructions. Built with a Flask REST backend and React frontend, leveraging Gemini's multimodal capabilities with persistent user favourites."
+              description="Built an AI-powered recipe generator using React, Flask, and Google Gemini API. Users can enter available ingredients to generate personalized recipes with step-by-step instructions, explore multimodal AI capabilities, and save favorite recipes for later."
               ghLink="https://github.com/sairajaggani/AI-Fridge-Chef"
             />
           </Col>
@@ -56,26 +56,10 @@ function Projects() {
                />
           </Col>
 
-          <Col md={4} className="project-card">
-            <ProjectCard
-              imgPath={makelab}
-              isBlog={false}
-              title="Missouri S&T MAKE Lab Website"
-              demoLink="https://make.mst.edu/"
-              description="University platform for Make lab for tool browsing, student login, appointment booking, and automated scored tests on canvas, students unlock equipment access by meeting score thresholds. React.js + Spring Boot REST API backend on AWS RDS/EC2 with GitHub Actions CI/CD."
-            />
-          </Col>
+       
 
-          <Col md={4} className="project-card">
-            <ProjectCard
-              imgPath={testcase}
-              isBlog={false}
-              title="Text Converter"
-              description="A React-based app to convert, format, and manipulate text easily. Includes features like upper/lowercase conversion, trimming, word count, and copy functionality. Perfect for quick text transformations and formatting needs. Built with React and Bootstrap for a responsive design."
-              ghLink="https://github.com/sairajaggani/TestCaseConverter"
-              demoLink="https://testcaseconverter.netlify.app/"
-            />
-          </Col>
+      
+          
 
           <Col md={4} className="project-card">
             <ProjectCard

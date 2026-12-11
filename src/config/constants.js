@@ -21,6 +21,10 @@ export const EDUCATION = {
   school: "Missouri University of Science & Technology",
   location: "Rolla, Missouri",
   date: "Aug 2023 – May 2025",
+  degree1: "Bachelor of Technology in Computer Science",
+  school1: "Sri Indu College of Engineering and Technology",
+  location1: "Hyderabad, India",
+  date1: "Aug 2018 – May 2022",
   coursework: [
     "Advanced Algorithms",
     "Distributed Systems",

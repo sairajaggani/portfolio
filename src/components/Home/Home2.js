@@ -55,6 +55,8 @@ function Home2() {
               </motion.div>
 
               <motion.div className="hero-cta-row" variants={item}>
+                
+             
                 <button
                   className="hero-cta-btn hero-cta-primary"
                   onClick={() =>
@@ -99,30 +101,31 @@ function Home2() {
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
-              I fell in love with programming, and ever since, I have been
-              exploring the world of tech, one bug at a time.
+    I turn ideas into products through code. I enjoy building intuitive applications,
+     solving complex problems, and exploring what's next in technology.
+      <b className="purple">Always curious. Always building. Always learning.</b>
               <br />
-              <br />I am fluent in languages like
+              <br />My journey in tech covers from
               <i>
-                <b className="purple"> Java, JavaScript, and Python. </b> and I
-                enjoy building full-stack web and mobile applications.
+                <b className="purple">  full-stack development to AI-powered automation </b> and mobile applications
+           
               </i>
               <br />
               <br />
-              My interests lie in creating modern
+              I enjoy engineering  
               <i>
-                <b className="purple"> Web products, Cloud-based solutions </b>
-                and also diving into{" "}
-                <b className="purple">mobile and data-driven projects.</b>
+                <b className="purple"> secure, scalable, and reliable solutions </b>
+              that turn complex challenges into {" "}
+                <b className="purple">meaningful products.</b>
               </i>
               <br />
               <br />
-              Whenever possible, I love crafting applications with{" "}
-              <b className="purple">Spring Boot, React, Node.js, </b> and
+              Outside of writing code, I'm always{" "}
+              <b className="purple">experimenting with new ideas, exploring emerging technologies </b> and
               <i>
-                <b className="purple"> exploring tools like Docker, AWS</b>
+                <b className="purple"> finding better ways to build things.</b>
               </i>
-              &nbsp; to bring ideas to life.
+              &nbsp;  
             </p>
 
             <div className="intro-education">
@@ -132,7 +135,20 @@ function Home2() {
                 <span className="intro-education-school">
                   {EDUCATION.school} · {EDUCATION.date}
                 </span>
+                
               </div>
+              
+            </div>
+            <div className="intro-education">
+              <FaGraduationCap className="intro-education-icon" />
+              <div>
+                <span className="intro-education-degree">{EDUCATION.degree1}</span>
+                <span className="intro-education-school">
+                  {EDUCATION.school1} · {EDUCATION.date1}
+                </span>
+                
+              </div>
+              
             </div>
           </Col>
 

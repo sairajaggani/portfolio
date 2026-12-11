@@ -1,12 +1,12 @@
 import React from "react";
-import { FaLayerGroup, FaMobileAlt, FaCloud } from "react-icons/fa";
+import { FaLayerGroup, FaMobileAlt, FaCloud, FaRobot } from "react-icons/fa";
 
 const areas = [
   {
     icon: <FaLayerGroup />,
-    title: "Full Stack Web",
+    title: "Full Stack Development",
     desc: "End-to-end apps from UI to deployment",
-    tags: ["React", "Spring Boot", "Node.js", "Next.js"],
+    tags: ["React", "Spring Boot", "Node.js", "Next.js", "Python"],
     color: "#61dafb",
   },
   {
@@ -22,6 +22,13 @@ const areas = [
     desc: "Scalable backends on Firebase, AWS & GCP",
     tags: ["Firebase", "AWS", "GCP", "Docker"],
     color: "#fb923c",
+  },
+    {
+    icon: <FaRobot />,
+    title: "AI-Powered Applications",
+    desc: "Intelligent applications leveraging AI and Automation",
+    tags: ["Python", "RAG", "Claude", "OpenAI"],
+    color: "#a23cfb",
   },
 ];
 
