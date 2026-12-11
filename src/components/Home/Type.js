@@ -6,7 +6,7 @@ function Type() {
     <Typewriter
       options={{
         strings: [
-          "Software Developer, Spring Boot, MERN-Stack, Devops, AWS, Mobile App Development",
+          "Software Developer, Spring Boot, MERN, Python, RAG, AI Agents, AWS, Mobile App Development",
         ],
         autoStart: true,
         loop: true,

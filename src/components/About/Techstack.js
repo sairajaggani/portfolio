@@ -18,7 +18,7 @@ import {
   SiSpringboot,
   SiNodedotjs,
   SiExpress,
-  SiDjango,
+  //SiDjango,
   SiFlask,
   SiFirebase,
   SiAndroidstudio,
@@ -69,7 +69,7 @@ const backendSkills = [
   { icon: <SiSpringboot />, name: "Spring Boot", color: "#6DB33F" },
   { icon: <SiNodedotjs />, name: "Node.js", color: "#339933" },
   { icon: <SiExpress />, name: "Express.js", color: "var(--text-primary)" },
-  { icon: <SiDjango />, name: "Django", color: "#00653eff" },
+ 
   { icon: <SiFlask />, name: "Flask", color: "var(--text-primary)" },
 ];
 

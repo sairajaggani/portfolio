@@ -100,7 +100,7 @@ function Home2() {
             </h1>
             <p className="home-about-body">
               I fell in love with programming, and ever since, I have been
-              exploring the world of tech — one bug at a time.
+              exploring the world of tech, one bug at a time.
               <br />
               <br />I am fluent in languages like
               <i>

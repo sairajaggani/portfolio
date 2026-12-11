@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Container } from "react-bootstrap";
 import { motion, AnimatePresence } from "framer-motion";
-import pdf from "../../Assets/Sai Raj Aggani Full Stack.pdf";
+import pdf from "../../Assets/resume.pdf";
 import { AiOutlineDownload } from "react-icons/ai";
 import { FiFileText, FiChevronUp } from "react-icons/fi";
 
@@ -45,7 +45,7 @@ function ResumeNew() {
           </button>
           <a
             href={pdf}
-            download="Sai_Raj_Aggani_Resume.pdf"
+            download="resume.pdf"
             className="resume-download-link"
             aria-label="Download Resume PDF"
           >

@@ -3,10 +3,10 @@ import { motion } from "framer-motion";
 
 const experiences = [
   {
-    title: "Full Stack Developer (Contract)",
-    company: "Reality AI Lab",
-    date: "Dec 2024 – May 2025",
-    location: "New York, NY — Remote",
+    title: "Full Stack Developer",
+    company: "VSIT",
+    date: "Jul 2025 – Aug 2026",
+    location: "Remote",
     description: [
       "Built a web-based AI tool discovery platform using React.js frontend and Spring Boot backend with JWT + Spring Security for role-based access control.",
       "Designed MongoDB-backed microservices for personalized tool recommendations; containerized with Docker and deployed to AWS EC2 with S3 for static asset storage.",
@@ -18,7 +18,7 @@ const experiences = [
   {
     title: "Student Web Developer",
     company: "Missouri S&T — MAKE Lab",
-    date: "Aug 2023 – Dec 2024",
+    date: "Jan 2024 – May 2025",
     location: "Rolla, Missouri",
     description: [
       "Led full-stack development of the official MAKE Lab website: React.js frontend, Spring Boot REST API backend, MySQL on AWS RDS, hosted on EC2 with Amplify.",
@@ -28,9 +28,9 @@ const experiences = [
     tech: ["React", "Spring Boot", "MySQL", "AWS RDS", "AWS EC2", "Docker", "GitHub Actions"],
   },
   {
-    title: "Software Developer Intern",
-    company: "T-Hub",
-    date: "Apr 2022 – Aug 2023",
+    title: "Software Developer",
+    company: "Wipro",
+    date: "Nov 2021 – Jul 2023",
     location: "Hyderabad, India",
     description: [
       "Built an Android tool (Java, Android Studio) for bulk generation, scanning, and validation of 10,000+ QR codes for physical key assets — fully replacing a manual process.",

@@ -27,8 +27,11 @@ function Education() {
             ))}
           </div>
         </div>
+        
       </div>
     </section>
+    
+    
   );
 }
 

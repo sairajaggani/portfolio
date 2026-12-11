@@ -5,7 +5,7 @@ export const PERSONAL = {
   email: "sairaj.aggani@gmail.com",
   title: "Full Stack Developer",
   github: "sairajaggani",
-  linkedIn: "https://www.linkedin.com/in/sai-raj-a4817a2a1",
+  linkedIn: "https://www.linkedin.com/in/sairaj-aggani",
   instagram: "https://www.instagram.com/sairaj_aggani/",
 };
 
@@ -31,8 +31,8 @@ export const EDUCATION = {
 };
 
 export const IMPACT_METRICS = [
-  { value: "3+", label: "Years Experience" },
+  { value: "4+", label: "Years Experience" },
   { value: "1000+", label: "Students Served" },
   { value: "10+", label: "Projects Shipped" },
-  { value: "40+", label: "Technologies" },
+  { value: "30+", label: "Technologies" },
 ];
